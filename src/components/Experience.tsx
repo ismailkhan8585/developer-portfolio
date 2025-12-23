@@ -8,47 +8,51 @@ export default function Experience() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   const experiences = [
-    {
-      type: 'work',
-      title: 'Senior Frontend Developer',
-      company: 'Tech Innovations Inc.',
-      period: '2021 - Present',
-      description: 'Leading frontend development team, architecting scalable React applications, mentoring junior developers, and implementing best practices.',
-      achievements: [
-        'Reduced application load time by 40%',
-        'Led migration to TypeScript',
-        'Implemented CI/CD pipeline'
-      ]
-    },
-    {
-      type: 'work',
-      title: 'React Developer',
-      company: 'Digital Solutions Ltd.',
-      period: '2019 - 2021',
-      description: 'Developed responsive web applications using React and modern JavaScript. Collaborated with design and backend teams.',
-      achievements: [
-        'Built 15+ production applications',
-        'Improved code quality with testing',
-        'Optimized SEO performance'
-      ]
-    },
-    {
-      type: 'work',
-      title: 'Frontend Developer',
-      company: 'StartUp Ventures',
-      period: '2018 - 2019',
-      description: 'Created user interfaces for web applications. Worked with HTML, CSS, JavaScript, and React.',
-      achievements: [
-        'Developed reusable component library',
-        'Implemented responsive designs',
-        'Integrated REST APIs'
-      ]
-    },
+   {
+  type: 'work',
+  title: 'Junior Frontend Developer (React / React Native)',
+  company: 'TechCreator',
+  period: '2023 - Present',
+  description: 'Working on building and maintaining modern web and mobile applications using React.js and React Native. Focused on creating responsive UI, integrating REST APIs, and improving user experience through clean and reusable components.',
+  achievements: [
+    'Developed multiple real-world projects using React and React Native',
+    'Integrated REST APIs for dynamic data handling',
+    'Improved UI consistency and responsiveness across devices',
+    'Worked with modern libraries like React Navigation and Axios'
+  ]
+},
+{
+  type: 'work',
+  title: 'React & React Native Developer (Projects & Freelance)',
+  company: 'Self-Directed / Practice Projects',
+  period: '2022 - 2023',
+  description: 'Built several practice and portfolio projects to strengthen skills in frontend and mobile app development. Learned best practices in component-based architecture, state management, and API integration.',
+  achievements: [
+    'Built a Movie App using React Native with real-time API data',
+    'Created a full-stack Todo App using React, Node.js, and MongoDB',
+    'Implemented navigation, authentication flow, and local storage',
+    'Improved debugging and problem-solving skills through hands-on development'
+  ]
+},
+{
+  type: 'work',
+  title: 'Frontend Developer (Learning & Training Phase)',
+  company: 'Self-Learning',
+  period: '2021 - 2022',
+  description: 'Focused on learning core frontend technologies and building a strong foundation in web development. Practiced by creating small projects and UI components.',
+  achievements: [
+    'Learned JavaScript fundamentals and ES6 concepts',
+    'Built responsive UIs using HTML, CSS, and Tailwind CSS',
+    'Practiced React basics including hooks, props, and state',
+    'Gained experience using Git and GitHub for version control'
+  ]
+}
+,
     {
       type: 'education',
       title: 'Bachelor of Computer Science',
-      company: 'University of Technology',
-      period: '2014 - 2018',
+      company: 'Abdul Wali Khan University Mardan',
+      period: '2020 - 2025',
       description: 'Studied computer science with focus on web technologies and software engineering.',
       achievements: [
         'GPA: 3.8/4.0',

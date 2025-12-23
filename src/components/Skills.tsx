@@ -22,6 +22,7 @@ export default function Skills() {
       title: 'Mobile',
       skills: [
         { name: 'React Native', level: 88 },
+         { name: 'CLI', level: 85 },
         { name: 'Expo', level: 85 }
       ]
     },

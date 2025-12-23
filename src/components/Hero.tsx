@@ -38,7 +38,7 @@ export default function Hero() {
           >
             Hi, I'm{' '}
             <span className="bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
-              Alex Johnson
+              Muhammad Ismail
             </span>
           </motion.h1>
 
@@ -48,7 +48,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-2xl sm:text-3xl text-gray-600 dark:text-gray-300 mb-4"
           >
-            Frontend & React Developer
+            Frontend & React & React native Developer
           </motion.p>
 
           <motion.p
@@ -57,8 +57,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-lg text-gray-500 dark:text-gray-400 max-w-2xl mx-auto mb-12"
           >
-            Building exceptional digital experiences with modern web technologies.
-            Passionate about clean code, user experience, and innovative solutions.
+           Building exceptional web and mobile applications using modern technologies. Passionate about clean code, intuitive user experiences, and innovative digital solutions.
           </motion.p>
 
           <motion.div
@@ -92,7 +91,7 @@ export default function Hero() {
           >
             <div className="flex justify-center gap-8 flex-wrap">
               {[
-                { number: '5+', label: 'Years Experience' },
+                { number: '2+', label: 'Years Experience' },
                 { number: '50+', label: 'Projects Completed' },
                 { number: '30+', label: 'Happy Clients' }
               ].map((stat, index) => (

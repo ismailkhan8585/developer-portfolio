@@ -74,8 +74,7 @@ export default function About() {
                   Passionate Developer & Problem Solver
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
-                  With over 5 years of experience in frontend development, I specialize in building
-                  modern, responsive web applications using React, TypeScript, and the latest web technologies.
+                With over 2+ years of experience in frontend and mobile application development, I specialize in building modern, responsive web and mobile applications using React, React Native, TypeScript, and the latest technologies.
                 </p>
                 <p className="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
                   I'm passionate about creating seamless user experiences and writing clean,

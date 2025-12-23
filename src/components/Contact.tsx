@@ -22,19 +22,19 @@ export default function Contact() {
     {
       icon: Mail,
       label: 'Email',
-      href: 'mailto:alex.johnson@example.com',
+      href: 'mailto:mi2694598@gmail.com',
       color: 'from-red-600 to-orange-500'
     },
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      href: 'https://linkedin.com',
+      href: 'https://www.linkedin.com/in/muhammad-ismail-494613326/',
       color: 'from-blue-600 to-blue-500'
     },
     {
       icon: Github,
       label: 'GitHub',
-      href: 'https://github.com',
+      href: 'https://github.com/ismailkhan8585',
       color: 'from-gray-700 to-gray-600'
     }
   ];

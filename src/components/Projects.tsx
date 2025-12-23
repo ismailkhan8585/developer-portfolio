@@ -2,7 +2,10 @@ import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef, useState } from 'react';
 import { ExternalLink, Github, X } from 'lucide-react';
-
+import CleaningMaster from '../assests/images/CleaningMaster.png';
+import techreator from '../assests/images/techreator.png';
+import TaxiRapport from '../assests/images/TaxiRapport.jpg';
+import Movie  from '../assests/images/Movie-App.webp';
 interface Project {
   id: number;
   title: string;
@@ -22,43 +25,43 @@ export default function Projects() {
   const projects: Project[] = [
     {
       id: 1,
-      title: 'E-Commerce Platform',
-      description: 'Full-stack e-commerce solution with payment integration',
-      longDescription: 'A comprehensive e-commerce platform built with React, Node.js, and Stripe. Features include product management, shopping cart, checkout flow, order tracking, and admin dashboard. Implemented responsive design and optimized for performance.',
-      image: 'https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800',
+      title: 'CleaningMastersLondon',
+      description: 'Full-stack CleaningMastersLondon',
+      longDescription: 'A service-booking web application built with Next.js, Node.js, TypeScript, and Tailwind CSS, enabling users to book and manage professional cleaning services with a fast, responsive, and user-friendly interface',
+      image:CleaningMaster,
       tech: ['React', 'Node.js', 'MongoDB', 'Stripe', 'Tailwind CSS'],
-      liveUrl: 'https://demo.example.com',
-      githubUrl: 'https://github.com'
+      liveUrl: 'https://cleaning-masters-london.vercel.app/',
+      githubUrl: 'https://github.com/ismailkhan8585/CleaningMastersLondon'
     },
     {
       id: 2,
-      title: 'Task Management App',
-      description: 'Collaborative project management tool with real-time updates',
-      longDescription: 'A powerful task management application with real-time collaboration features. Built with React, Firebase, and Material-UI. Includes drag-and-drop functionality, team collaboration, notifications, and analytics dashboard.',
-      image: 'https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tech: ['React', 'Firebase', 'TypeScript', 'Redux'],
-      liveUrl: 'https://demo.example.com',
-      githubUrl: 'https://github.com'
+      title: 'TechCreator',
+      description: 'Software Development & Digital Growth Platform',
+      longDescription:  'TechCreator is a full-featured software development and digital growth platform designed to help businesses build powerful online presences. Built with modern web technologies, the platform showcases TechCreator’s services in custom software solutions, web and mobile application development, UX/UI design, and digital marketing strategies. The site delivers a clear, responsive, and professional experience that communicates the company’s capabilities to potential clients and leads, emphasizing intuitive navigation and compelling service presentation.',
+      image:techreator,
+      tech: ['Next.js', 'React', 'Tailwind CSS', 'Node.js', 'SEO'],
+      liveUrl: 'https://www.techcreator.co/',
+      githubUrl: 'https://github.com/ismailkhan8585/TechCreator'
     },
     {
       id: 3,
-      title: 'Social Media Dashboard',
-      description: 'Analytics dashboard for social media metrics',
-      longDescription: 'An analytics dashboard that aggregates data from multiple social media platforms. Features interactive charts, real-time updates, and customizable widgets. Built with React, D3.js, and integrated with various social media APIs.',
-      image: 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tech: ['React', 'D3.js', 'REST APIs', 'Tailwind CSS'],
-      liveUrl: 'https://demo.example.com',
-      githubUrl: 'https://github.com'
+      title: 'Movie-App',
+      description: 'React Native Movie Discovery Application',
+      longDescription:  'A cross-platform movie discovery mobile application developed using React Native that enables users to browse trending and popular movies, view detailed movie information, explore cast profiles, and discover similar movies in real time. The app focuses on clean UI design, smooth navigation, and performance, delivering a seamless experience on Android devices. It integrates external movie REST APIs to fetch up-to-date data and uses optimized components for fast rendering and intuitive user interaction.',
+      image: Movie,
+      tech: ['React Native', 'javascripit', 'NativeWind',],
+      liveUrl: 'https://github.com/ismailkhan8585/Movie-App/releases',
+      githubUrl: 'https://github.com/ismailkhan8585/Movie-App'
     },
     {
       id: 4,
-      title: 'Fitness Tracker Mobile App',
-      description: 'React Native app for tracking workouts and nutrition',
-      longDescription: 'A comprehensive fitness tracking mobile application built with React Native. Features include workout logging, nutrition tracking, progress charts, and social sharing. Integrated with device sensors for activity tracking.',
-      image: 'https://images.pexels.com/photos/4162485/pexels-photo-4162485.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tech: ['React Native', 'Expo', 'Firebase', 'Redux'],
-      liveUrl: 'https://demo.example.com',
-      githubUrl: 'https://github.com'
+      title: 'TaxiRapport',
+      description: 'React Native Taxi Activity & Trip Reporting App',
+      longDescription: 'TaxiRapport is a mobile application built with React Native to help taxi drivers track daily trips, driving activity, and earnings in a structured and efficient way. The app allows users to log trips, monitor performance summaries, and review historical driving data through a clean and user-friendly interface. It focuses on reliability, smooth navigation, and real-time data management to support drivers in managing their work more effectively.',
+      image: TaxiRapport,
+      tech: ['React Native', 'CLI', 'Firebase', 'Redux'],
+      liveUrl: 'https://apps.apple.com/pk/app/taxirapport/id6742173529',
+      githubUrl: 'https://github.com/ismailkhan8585/TaxiRapport-ReactNative'
     },
     {
       id: 5,
