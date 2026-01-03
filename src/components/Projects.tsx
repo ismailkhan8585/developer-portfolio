@@ -1,11 +1,12 @@
-import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
-import { useRef, useState } from 'react';
-import { ExternalLink, Github, X } from 'lucide-react';
-import CleaningMaster from '../assests/images/CleaningMaster.png';
-import techreator from '../assests/images/techreator.png';
-import TaxiRapport from '../assests/images/TaxiRapport.jpg';
-import Movie  from '../assests/images/Movie-App.webp';
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef, useState } from "react";
+import { ExternalLink, Github, X } from "lucide-react";
+import CleaningMaster from "../assests/images/CleaningMaster.png";
+import techreator from "../assests/images/techreator.png";
+import TaxiRapport from "../assests/images/TaxiRapport.jpg";
+import Movie from "../assests/images/Movie-App.webp";
+import Aipocket from "../assests/images/AI-pocket.png";
 interface Project {
   id: number;
   title: string;
@@ -19,70 +20,86 @@ interface Project {
 
 export default function Projects() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
   const projects: Project[] = [
     {
       id: 1,
-      title: 'CleaningMastersLondon',
-      description: 'Full-stack CleaningMastersLondon',
-      longDescription: 'A service-booking web application built with Next.js, Node.js, TypeScript, and Tailwind CSS, enabling users to book and manage professional cleaning services with a fast, responsive, and user-friendly interface',
-      image:CleaningMaster,
-      tech: ['React', 'Node.js', 'MongoDB', 'Stripe', 'Tailwind CSS'],
-      liveUrl: 'https://cleaning-masters-london.vercel.app/',
-      githubUrl: 'https://github.com/ismailkhan8585/CleaningMastersLondon'
+      title: "CleaningMastersLondon",
+      description: "Full-stack CleaningMastersLondon",
+      longDescription:
+        "A service-booking web application built with Next.js, Node.js, TypeScript, and Tailwind CSS, enabling users to book and manage professional cleaning services with a fast, responsive, and user-friendly interface",
+      image: CleaningMaster,
+      tech: ["React", "Node.js", "MongoDB", "Stripe", "Tailwind CSS"],
+      liveUrl: "https://cleaning-masters-london.vercel.app/",
+      githubUrl: "https://github.com/ismailkhan8585/CleaningMastersLondon",
     },
     {
       id: 2,
-      title: 'TechCreator',
-      description: 'Software Development & Digital Growth Platform',
-      longDescription:  'TechCreator is a full-featured software development and digital growth platform designed to help businesses build powerful online presences. Built with modern web technologies, the platform showcases TechCreator’s services in custom software solutions, web and mobile application development, UX/UI design, and digital marketing strategies. The site delivers a clear, responsive, and professional experience that communicates the company’s capabilities to potential clients and leads, emphasizing intuitive navigation and compelling service presentation.',
-      image:techreator,
-      tech: ['Next.js', 'React', 'Tailwind CSS', 'Node.js', 'SEO'],
-      liveUrl: 'https://www.techcreator.co/',
-      githubUrl: 'https://github.com/ismailkhan8585/TechCreator'
+      title: "TechCreator",
+      description: "Software Development & Digital Growth Platform",
+      longDescription:
+        "TechCreator is a full-featured software development and digital growth platform designed to help businesses build powerful online presences. Built with modern web technologies, the platform showcases TechCreator’s services in custom software solutions, web and mobile application development, UX/UI design, and digital marketing strategies. The site delivers a clear, responsive, and professional experience that communicates the company’s capabilities to potential clients and leads, emphasizing intuitive navigation and compelling service presentation.",
+      image: techreator,
+      tech: ["Next.js", "React", "Tailwind CSS", "Node.js", "SEO"],
+      liveUrl: "https://www.techcreator.co/",
+      githubUrl: "https://github.com/ismailkhan8585/TechCreator",
     },
     {
       id: 3,
-      title: 'Movie-App',
-      description: 'React Native Movie Discovery Application',
-      longDescription:  'A cross-platform movie discovery mobile application developed using React Native that enables users to browse trending and popular movies, view detailed movie information, explore cast profiles, and discover similar movies in real time. The app focuses on clean UI design, smooth navigation, and performance, delivering a seamless experience on Android devices. It integrates external movie REST APIs to fetch up-to-date data and uses optimized components for fast rendering and intuitive user interaction.',
+      title: "Movie-App",
+      description: "React Native Movie Discovery Application",
+      longDescription:
+        "A cross-platform movie discovery mobile application developed using React Native that enables users to browse trending and popular movies, view detailed movie information, explore cast profiles, and discover similar movies in real time. The app focuses on clean UI design, smooth navigation, and performance, delivering a seamless experience on Android devices. It integrates external movie REST APIs to fetch up-to-date data and uses optimized components for fast rendering and intuitive user interaction.",
       image: Movie,
-      tech: ['React Native', 'javascripit', 'NativeWind',],
-      liveUrl: 'https://github.com/ismailkhan8585/Movie-App/releases',
-      githubUrl: 'https://github.com/ismailkhan8585/Movie-App'
+      tech: ["React Native", "javascripit", "NativeWind"],
+      liveUrl: "https://github.com/ismailkhan8585/Movie-App/releases",
+      githubUrl: "https://github.com/ismailkhan8585/Movie-App",
     },
     {
       id: 4,
-      title: 'TaxiRapport',
-      description: 'React Native Taxi Activity & Trip Reporting App',
-      longDescription: 'TaxiRapport is a mobile application built with React Native to help taxi drivers track daily trips, driving activity, and earnings in a structured and efficient way. The app allows users to log trips, monitor performance summaries, and review historical driving data through a clean and user-friendly interface. It focuses on reliability, smooth navigation, and real-time data management to support drivers in managing their work more effectively.',
+      title: "TaxiRapport",
+      description: "React Native Taxi Activity & Trip Reporting App",
+      longDescription:
+        "TaxiRapport is a mobile application built with React Native to help taxi drivers track daily trips, driving activity, and earnings in a structured and efficient way. The app allows users to log trips, monitor performance summaries, and review historical driving data through a clean and user-friendly interface. It focuses on reliability, smooth navigation, and real-time data management to support drivers in managing their work more effectively.",
       image: TaxiRapport,
-      tech: ['React Native', 'CLI', 'Firebase', 'Redux'],
-      liveUrl: 'https://apps.apple.com/pk/app/taxirapport/id6742173529',
-      githubUrl: 'https://github.com/ismailkhan8585/TaxiRapport-ReactNative'
+      tech: ["React Native", "CLI", "Firebase", "Redux"],
+      liveUrl: "https://apps.apple.com/pk/app/taxirapport/id6742173529",
+      githubUrl: "https://github.com/ismailkhan8585/TaxiRapport-ReactNative",
     },
     {
       id: 5,
-      title: 'Weather Forecast App',
-      description: 'Real-time weather updates with beautiful UI',
-      longDescription: 'A sleek weather application providing real-time forecasts and weather data. Features include location-based weather, 7-day forecasts, weather maps, and weather alerts. Built with React and integrated with OpenWeatherMap API.',
-      image: 'https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tech: ['React', 'Weather API', 'Geolocation', 'Tailwind CSS'],
-      liveUrl: 'https://demo.example.com',
-      githubUrl: 'https://github.com'
+      title: "AI Pocket Agent",
+      description:
+        "An AI-powered mobile assistant with secure authentication and smart features",
+      longDescription:
+        "AI Pocket Agent is a full-stack AI-powered mobile application built with React Native and Expo. It provides a seamless conversational AI experience with secure user authentication using Expo Clerk. The app is designed with a modern, responsive UI and focuses on performance, scalability, and real-world usability. It integrates AI capabilities to assist users in daily tasks through a clean and intuitive interface.",
+      image: Aipocket,
+      tech: [
+        "React Native",
+        "Expo",
+        "Expo Router",
+        "Expo Clerk",
+        "AI APIs",
+        "Firebase",
+        "Tailwind / NativeWind",
+      ],
+      liveUrl: "https://github.com/ismailkhan8585/AI-Pocket-Agent-React-Native/releases/tag/v1.0.0",
+      githubUrl: "https://github.com/ismailkhan8585/AI-Pocket-Agent-React-Native",
     },
     {
       id: 6,
-      title: 'AI Chat Application',
-      description: 'Real-time chat app with AI-powered responses',
-      longDescription: 'An intelligent chat application with AI-powered responses and real-time messaging. Features include group chats, file sharing, emoji reactions, and smart reply suggestions. Built with React, WebSocket, and OpenAI API.',
-      image: 'https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800',
-      tech: ['React', 'WebSocket', 'OpenAI', 'Node.js'],
-      liveUrl: 'https://demo.example.com',
-      githubUrl: 'https://github.com'
-    }
+      title: "AI Chat Application",
+      description: "Real-time chat app with AI-powered responses",
+      longDescription:
+        "An intelligent chat application with AI-powered responses and real-time messaging. Features include group chats, file sharing, emoji reactions, and smart reply suggestions. Built with React, WebSocket, and OpenAI API.",
+      image:
+        "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800",
+      tech: ["React", "WebSocket", "OpenAI", "Node.js"],
+      liveUrl: "https://demo.example.com",
+      githubUrl: "https://github.com",
+    },
   ];
 
   const container = {
@@ -90,14 +107,14 @@ export default function Projects() {
     show: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.1
-      }
-    }
+        staggerChildren: 0.1,
+      },
+    },
   };
 
   const item = {
     hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0 }
+    show: { opacity: 1, y: 0 },
   };
 
   return (
@@ -141,7 +158,9 @@ export default function Projects() {
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
-                    <span className="text-white font-medium">Click to view details</span>
+                    <span className="text-white font-medium">
+                      Click to view details
+                    </span>
                   </div>
                 </div>
                 <div className="p-6">

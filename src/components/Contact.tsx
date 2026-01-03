@@ -186,7 +186,7 @@ export default function Contact() {
       >
         <div className="border-t border-gray-200 dark:border-gray-800 pt-8">
           <p className="text-gray-600 dark:text-gray-400">
-            © 2024 Alex Johnson. Built with React & Tailwind CSS
+            © 2026 Muhammad Ismail. Built with React & Tailwind CSS
           </p>
         </div>
       </motion.div>
